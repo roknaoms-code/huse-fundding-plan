@@ -1,2 +1,2 @@
-# huse-fundding-plan
-huse-fundding-plan
+# house-fundding-plan
+house-fundding-plan
